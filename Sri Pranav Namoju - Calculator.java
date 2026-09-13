@@ -346,7 +346,7 @@ public class Main implements ActionListener {
 
 
                 case "×":
-                result = num1 - num2; //change this
+                result = num1 * num2; //change this
                 break;
 
 
